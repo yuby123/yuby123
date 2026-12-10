@@ -1,19 +1,35 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=200&section=header&text=Ahmad%20Sulthon&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Game%20and%20Software%20Developer&descAlignY=60&descSize=16" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=200&section=header&text=Ahmad%20Sulthon&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=QA%20Engineer%20and%20Software%20Developer&descAlignY=60&descSize=16" alt="Header Banner" />
 
   <a href="https://github.com/yuby123">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+Kovoxel+Grid+Building+System+in+Unity+6;C%23+%2F+.NET+%26+TypeScript+Software+Developer;Linux+Server+Automation+%26+Supabase+Builder" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=QA+Engineer+%26+Software+Developer;Creator+of+dompt.my.id+%26+Kovoxel+Grid+Building+System;Unity+6+%7C+C%23+%7C+TypeScript+%7C+Supabase+%7C+Linux" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <a href="https://ahmadsulthon.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-ahmadsulthon.vercel.app-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://dompt.my.id">
+    <img src="https://img.shields.io/badge/Live_App-dompt.my.id-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="dompt.my.id" />
   </a>
 </div>
 
 <br/>
 
+<h3 align="center">Featured Releases</h3>
+
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="760">
-        <b>Currently Building: Kovoxel Grid Building System</b><br/>
-        <sub>Modular 3D Grid Building System asset for Unity 6 (URP) featuring tactile grid shaders, placement preview, undo/redo, surface stacking, and JSON save/load.</sub>
+      <td width="380" valign="top">
+        <b><a href="https://dompt.my.id">dompt.my.id</a></b> &nbsp;<code>Live</code><br/>
+        <sub>Proyek terbaru yang baru dirilis dan dapat diakses langsung di <a href="https://dompt.my.id">dompt.my.id</a>.</sub>
+      </td>
+      <td width="380" valign="top">
+        <b>Kovoxel Grid Building System</b> &nbsp;<code>Unity 6</code><br/>
+        <sub>Asset modular 3D Grid Building System untuk Unity 6 (URP) dengan placement preview, undo/redo, surface stacking, dan JSON save/load.</sub>
       </td>
     </tr>
   </table>
