@@ -55,22 +55,25 @@ Core Stack
 </a>
 </div>
 
-Engineering Metrics
+<br/>
+
+### Engineering Metrics
 
 <div align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&chart_color=38BDF8" alt="Profile Details" />
+  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuby123&name=Ahmad%20Sulthon&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&chart_color=38BDF8" alt="Profile Details" />
 </div>
 
 <div align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&text_color=94A3B8" alt="Top Languages" />
+  <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&hide_logo=true" alt="GitHub Stats" />
+  <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&text_color=94A3B8" alt="Top Languages" />
 </div>
 
 <div align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&text_color=94A3B8&chart_color=38BDF8&utcOffset=7" alt="Productive Time" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=yuby123&background=090D16&border=1E293B&border_radius=6&stroke=1E293B&ring=38BDF8&fire=10B981&currStreakLabel=F8FAFC&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
+  <img width="700" src="https://streak-stats.demolab.com/?user=yuby123&background=090D16&border=1E293B&border_radius=6&stroke=1E293B&ring=38BDF8&fire=10B981&currStreakLabel=F8FAFC&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
 </div>
 
+<br/>
+
 <div align="center">
-<sub>Jakarta, Indonesia &nbsp;·&nbsp; <a href="https://ahmadsulthon.vercel.app/">ahmadsulthon.vercel.app</a> &nbsp;·&nbsp; <a href="https://dompt.my.id">dompt.my.id</a></sub>
+  <sub>Jakarta, Indonesia &nbsp;·&nbsp; <a href="https://ahmadsulthon.vercel.app/">ahmadsulthon.vercel.app</a> &nbsp;·&nbsp; <a href="https://dompt.my.id">dompt.my.id</a></sub>
 </div>
