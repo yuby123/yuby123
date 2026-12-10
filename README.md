@@ -1,71 +1,63 @@
 <div align="center">
-<a href="https://ahmadsulthon.vercel.app/">
-<img src="./hero-banner.svg" width="100%" alt="Ahmad Sulthon — QA Engineer, Software & Unity 6 Developer" />
-</a>
-</div>
-
-<div align="center">
-<a href="https://ahmadsulthon.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-ahmadsulthon.vercel.app-0B0F19?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=111827" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://dompt.my.id">
-<img src="https://img.shields.io/badge/Live_Product-dompt.my.id-0B0F19?style=flat-square&logo=googlechrome&logoColor=10B981&labelColor=111827" alt="dompt.my.id" />
-</a>
-&nbsp;
-<a href="https://www.google.com/search?q=https://github.com/yuby123%3Ftab%3Drepositories">
-<img src="https://img.shields.io/badge/Repositories-yuby123-0B0F19?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=111827" alt="GitHub" />
-</a>
-</div>
-
-Selected Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://dompt.my.id">dompt.my.id</a> &nbsp;<code>Live</code></h4>
-<p>Produk web terbaru yang baru dirilis dan aktif digunakan di <a href="https://dompt.my.id">dompt.my.id</a>.</p>
-<sub><code>Web App</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Supabase</code></sub>
-</td>
-<td width="50%" valign="top">
-<h4>Kovoxel Grid Building System &nbsp;<code>Unity 6</code></h4>
-<p>Asset modular 3D Grid Building System untuk Unity 6 (URP) dengan tactile grid shader, placement preview, undo/redo, surface stacking, dan JSON save/load.</p>
-<sub><code>Unity 6</code> &nbsp; <code>C#</code> &nbsp; <code>URP Shader</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4><a href="https://www.google.com/search?q=https://github.com/yuby123/BookingManagementApp">BookingManagementApp</a></h4>
-<p>Sistem manajemen pemesanan terstruktur dengan arsitektur C# / .NET.</p>
-<sub><code>C#</code> &nbsp; <code>.NET</code></sub>
-</td>
-<td width="50%" valign="top">
-<h4><a href="https://www.google.com/search?q=https://github.com/yuby123/SupplyManagement4.8">SupplyManagement4.8</a></h4>
-<p>Aplikasi manajemen suplai dan inventaris berbasis web.</p>
-<sub><code>JavaScript</code> &nbsp; <code>Web</code></sub>
-</td>
-</tr>
-</table>
-
-Core Stack
-
-<div align="left">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=unity,cs,dotnet,ts,js,supabase,flutter,linux,git,github&perline=10" alt="Core Tech Stack" />
-</a>
+  <a href="https://ahmadsulthon.vercel.app/"><img src="./hero-banner.svg" width="100%" alt="Ahmad Sulthon — QA Engineer, Software & Unity 6 Developer" /></a>
 </div>
 
 <br/>
 
-### Engineering Metrics
+<div align="center">
+  <a href="https://ahmadsulthon.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahmadsulthon.vercel.app-0B0F19?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=111827" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://dompt.my.id"><img src="https://img.shields.io/badge/Live_Product-dompt.my.id-0B0F19?style=flat-square&logo=googlechrome&logoColor=10B981&labelColor=111827" alt="dompt.my.id" /></a>&nbsp;&nbsp;<a href="https://github.com/yuby123?tab=repositories"><img src="https://img.shields.io/badge/Repositories-yuby123-0B0F19?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=111827" alt="GitHub" /></a>
+</div>
+
+<br/>
+
+<h3>Selected Work</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://dompt.my.id">dompt.my.id</a> &nbsp;<code>Live</code></h4>
+      <p>Produk web terbaru yang baru dirilis dan aktif digunakan secara publik.</p>
+      <sub><code>Web App</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Supabase</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Kovoxel Grid Building System &nbsp;<code>Unity 6</code></h4>
+      <p>Asset modular 3D Grid Building System untuk Unity 6 (URP) dengan tactile grid shader, placement preview, undo/redo, surface stacking, dan JSON save/load.</p>
+      <sub><code>Unity 6</code> &nbsp; <code>C#</code> &nbsp; <code>URP Shader</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/yuby123/BookingManagementApp">BookingManagementApp</a></h4>
+      <p>Sistem manajemen pemesanan terstruktur dengan arsitektur C# / .NET.</p>
+      <sub><code>C#</code> &nbsp; <code>.NET</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/yuby123/SupplyManagement4.8">SupplyManagement4.8</a></h4>
+      <p>Aplikasi manajemen suplai dan inventaris berbasis web.</p>
+      <sub><code>JavaScript</code> &nbsp; <code>Web</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<h3>Core Stack</h3>
+
+<p align="left">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=unity,cs,dotnet,ts,js,supabase,flutter,linux,git,github&perline=10" alt="Core Tech Stack" /></a>
+</p>
+
+<br/>
+
+<h3>Engineering Metrics</h3>
 
 <div align="center">
   <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yuby123&name=Ahmad%20Sulthon&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&chart_color=38BDF8" alt="Profile Details" />
 </div>
 
 <div align="center">
-  <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&hide_logo=true" alt="GitHub Stats" />
-  <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&text_color=94A3B8" alt="Top Languages" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&hide_logo=true" alt="GitHub Stats" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuby123&theme=dark&bg_color=090D16&border_color=1E293B&title_color=F8FAFC&text_color=94A3B8" alt="Top Languages" />
 </div>
 
 <div align="center">
